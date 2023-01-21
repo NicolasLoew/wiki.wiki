@@ -8,7 +8,7 @@
 </ul>
 
 <ul>
-  <li>Top level page
+  <li>Shared Hosting
     <ul>
       <li>Sub-page</li>
       <li>Sub-page two</li>
