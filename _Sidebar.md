@@ -1,8 +1,9 @@
 <ul>
   <li>VPS
     <ul>
-      <li> <p><a href="https://github.com/NicolasLoew/wiki/wiki/Not-enough-space-available-on--run-systemd" target="_blank">Not enough space available on run systemd</a></p></li>
-<li>    </li>
+      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Not-enough-space-available-on--run-systemd" target="_blank">Not enough space available on run systemd</a></p></li>
+
+<li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Run-(only)-Speedtest-on-VPS-using-YABS" target="_blank">Run (only) Speedtest on VPS using YABS</a></p></li>
     </ul>
 </li>
 </ul>
