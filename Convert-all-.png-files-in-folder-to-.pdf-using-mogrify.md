@@ -20,5 +20,9 @@ This converts and replaces all .png files in a folder to .pdf files. Also works 
 
 5. Save and exit and try again.
 
+
+**More info:**
 https://linuxhint.com/imagemagick-convert-pdf-png/
+https://imagemagick.org/script/mogrify.php
+https://imagemagick.org/discourse-server/viewtopic.php?t=34728
 
