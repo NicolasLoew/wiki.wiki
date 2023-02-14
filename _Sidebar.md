@@ -29,7 +29,7 @@
 <ul>
   <li>Top level page
     <ul>
-      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Run-(only)-Speedtest-on-VPS-using-YABS" target="_blank">Convert all .png files in folder to .pdf using mogrify</a></p></li>
+      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Convert-all-.png-files-in-folder-to-.pdf-using-mogrify" target="_blank">Convert all .png files in folder to .pdf using mogrify</a></p></li>
       <li>Sub-page two</li>
     </ul>
 </li>
