@@ -30,8 +30,9 @@
 <ul>
   <li>Linux
     <ul>
-      <li>Setup Chrome RDP on Ubuntu</li>
-      <li>Sub-page two</li>
+      <li>[Setup Chrome RDP on Ubuntu](https://github.com/NicolasLoew/wiki/wiki/Setup-Chrome-RDP-on-Ubuntu)</li>
+      <li>Sub-page</li>
+      <li>Sub-page two</li
     </ul>
 </li>
 </ul>
