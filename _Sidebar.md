@@ -30,8 +30,8 @@
 <ul>
   <li>Linux
     <ul>
-      <li>[Setup Chrome RDP on Ubuntu](https://github.com/NicolasLoew/wiki/wiki/Setup-Chrome-RDP-on-Ubuntu)</li>
-      <li>Sub-page</li>
+      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Setup-Chrome-RDP-on-Ubuntu" target="_blank">Setup Chrome RDP on Ubuntu</a></p></li>
+      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/OpenVPN---Allow-clients-to-talk-to-each-other" target="_blank">OpenVPN - Allow clients to talk to each other</a></p></li>
       <li>Sub-page two</li
     </ul>
 </li>
