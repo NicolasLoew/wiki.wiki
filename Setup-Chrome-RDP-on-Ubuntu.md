@@ -13,5 +13,5 @@ Then reopen the remote desktop extension.
 
 **Helpful links**:
 
-https://www.helpwire.app/blog/chrome-remote-desktop-linux/
+https://www.helpwire.app/blog/chrome-remote-desktop-linux/ <br>
 https://support.google.com/chrome/answer/1649523#linux-crd&zippy=%2Cuse-chrome-remote-desktop-on-linux
