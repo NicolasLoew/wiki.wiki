@@ -17,4 +17,4 @@ For facilitate identification and processing, you MUST change the file suffix to
 <br> --> For facilitate identification and processing, you MUST change the file suffix to .vtoy. This is mandatory.
 
 
-More info: https://www.ventoy.net/en/plugin_vtoyboot.html
+More info: https://www.ventoy.net/en/plugin_vtoyboot.html ; https://www.youtube.com/watch?v=uBjpJl5nMGQ
