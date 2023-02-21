@@ -15,3 +15,6 @@ For facilitate identification and processing, you MUST change the file suffix to
 - Rename like ubuntu20.04.vdi.vtoy or  Manjaro.vhd.vtoy (keep vdi/vhd in file name and add .vtoy)
 - Now you can copy the vdi/vhd file to the Ventoy USB drive and boot it.
 <br> --> For facilitate identification and processing, you MUST change the file suffix to .vtoy. This is mandatory.
+
+
+More info: https://www.ventoy.net/en/plugin_vtoyboot.html
