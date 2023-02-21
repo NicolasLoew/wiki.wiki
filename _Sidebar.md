@@ -1,9 +1,18 @@
 <ul>
-  <li>VPS
+  <li>Linux
     <ul>
-      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Not-enough-space-available-on--run-systemd" target="_blank">Not enough space available on run systemd</a></p></li>
+      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Setup-Chrome-RDP-on-Ubuntu" target="_blank">Setup Chrome RDP on Ubuntu</a></p></li>
+      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/OpenVPN---Allow-clients-to-talk-to-each-other" target="_blank">OpenVPN - Allow clients to talk to each other</a></p></li>
+      <li>Sub-page two</li
+    </ul>
+</li>
+</ul>
 
-<li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Run-(only)-Speedtest-on-VPS-using-YABS" target="_blank">Run (only) Speedtest on VPS using YABS</a></p></li>
+<ul>
+  <li>Linux Tools
+    <ul>
+      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Convert-all-.png-files-in-folder-to-.pdf-using-mogrify" target="_blank">Convert all .png files in folder to .pdf using mogrify</a></p></li>
+      <li>Sub-page two</li>
     </ul>
 </li>
 </ul>
@@ -17,22 +26,12 @@
 </li>
 </ul>
 
-
 <ul>
-  <li>Linux Tools
+  <li>VPS
     <ul>
-      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Convert-all-.png-files-in-folder-to-.pdf-using-mogrify" target="_blank">Convert all .png files in folder to .pdf using mogrify</a></p></li>
-      <li>Sub-page two</li>
-    </ul>
-</li>
-</ul>
+      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Not-enough-space-available-on--run-systemd" target="_blank">Not enough space available on run systemd</a></p></li>
 
-<ul>
-  <li>Linux
-    <ul>
-      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Setup-Chrome-RDP-on-Ubuntu" target="_blank">Setup Chrome RDP on Ubuntu</a></p></li>
-      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/OpenVPN---Allow-clients-to-talk-to-each-other" target="_blank">OpenVPN - Allow clients to talk to each other</a></p></li>
-      <li>Sub-page two</li
+<li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Run-(only)-Speedtest-on-VPS-using-YABS" target="_blank">Run (only) Speedtest on VPS using YABS</a></p></li>
     </ul>
 </li>
 </ul>
@@ -40,8 +39,8 @@
 <ul>
   <li>VirtualBox
     <ul> 
-      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/VirtualBox:-Convert-vdi-or-vhd-to-iso" target="_blank">VirtualBox: Convert vdi or vhd to iso</a></p></li>      
-<li>Sub-page two</li>
+      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/VirtualBox:-Convert-vdi-or-vhd-to-iso" target="_blank">VirtualBox: Convert vdi or vhd to iso</a></p></li>   
+<li><p><a href="https://github.com/NicolasLoew/wiki/wiki/VirtualBox:-Create-bootable-VDI-VHD-using-Ventoy" target="_blank">VirtualBox: VirtualBox: Create bootable VDI VHD using Ventoy   </a></p></li>
     </ul>
 </li>
 </ul>
