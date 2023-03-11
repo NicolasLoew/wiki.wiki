@@ -1,4 +1,4 @@
-In order to create a private backup copy of an audiobook, ffmpeg can be used to convert Audible .aax file to .mp3 file.
+In order to create a private backup copy of an audiobook, ffmpeg can be used to convert .aax file to .mp3 file.
 
 XXXX= personal auth code
 
