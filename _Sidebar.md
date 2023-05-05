@@ -34,6 +34,8 @@
 <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Run-(only)-Speedtest-on-VPS-using-YABS" target="_blank">Run (only) Speedtest on VPS using YABS</a></p></li>
     </ul>
 </li>
+
+https://github.com/NicolasLoew/wiki/wiki/Ubuntu-22.04-LTS-requires-specific-SSH-Key-Algorithm---ECDSA
 </ul>
 
 <ul>
