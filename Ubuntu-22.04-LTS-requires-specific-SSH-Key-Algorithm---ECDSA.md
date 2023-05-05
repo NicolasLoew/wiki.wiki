@@ -1,4 +1,4 @@
-
+It appears this new standard is required to use SSH Key Auth with Ubuntu 22.04 LTS+
 
 _The solution for me was to use ECDSA algorithm for creating the keypair._
 
