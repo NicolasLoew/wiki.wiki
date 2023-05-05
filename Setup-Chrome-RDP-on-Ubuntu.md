@@ -15,6 +15,8 @@ Then reopen the remote desktop extension.
 `sudo nano /etc/gdm3/custom.conf` (comment out autologin and user to autologin, or disable)
 https://vitux.com/how-to-enable-disable-automatic-login-in-ubuntu/
 
+6. Reboot
+
 
 
 **Helpful links**:
