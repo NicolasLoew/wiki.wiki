@@ -1,0 +1,1 @@
+`yt-dlp --verbose --embed-sub -f b --cookies-from-browser BROWSER --merge-output-format mkv URL`
