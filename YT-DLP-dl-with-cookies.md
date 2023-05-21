@@ -13,3 +13,15 @@ best[height=1080] ---> video quality (240, 360, 480, 720, 1080)
 Of course for premium video you will need a premium account and export your cookies.
 
 --cookies crunchyroll.com_cookies.txt
+
+--------------------
+
+yt-dlp LINK
+--all-subs
+--embed-subs
+--convert-subs srt -k
+--embed-metadata
+-u YOUR_EMAIL
+-p YOUR_PASS
+--user-agent "USER_AGENT"
+--cookies cookies.txt
