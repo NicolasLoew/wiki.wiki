@@ -18,10 +18,17 @@ Of course for premium video you will need a premium account and export your cook
 
 yt-dlp LINK
 --all-subs
+
 --embed-subs
+
 --convert-subs srt -k
+
 --embed-metadata
+
 -u YOUR_EMAIL
+
 -p YOUR_PASS
+
 --user-agent "USER_AGENT"
+
 --cookies cookies.txt
