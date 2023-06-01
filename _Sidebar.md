@@ -54,9 +54,9 @@
 <ul>
   <li> Plex Homeserver
     <ul>
-      <li>Mounting external hard drive (owner: ympker): FSTAB</li>
-      <li>Sub-page two</li>
-    </ul>
+      <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Mounting-external-hard-drive-(owner:-ympker):-FSTAB" target="_blank">Mounting external hard drive (owner: ympker): FSTAB</a></p></li> 
+
+ 
 </li>
 </ul>
 
