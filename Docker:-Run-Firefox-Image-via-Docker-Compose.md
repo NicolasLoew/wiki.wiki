@@ -28,7 +28,7 @@ services:
 
       - PASSWORD=xyz
 
-      - CUSTOM_USER=ympker
+      - CUSTOM_USER=username
 
     volumes:
 
