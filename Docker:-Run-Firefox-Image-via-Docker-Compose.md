@@ -43,3 +43,6 @@ services:
     shm_size: "1gb"
 
     restart: unless-stopped
+
+
+Delete all Docker Images that are currently stopped: `docker system prune` 
