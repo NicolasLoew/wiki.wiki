@@ -4,7 +4,7 @@
 
       <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Setup-Chrome-RDP-on-Ubuntu" target="_blank">Setup Chrome RDP on Ubuntu</a></p></li>
       <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/OpenVPN---Allow-clients-to-talk-to-each-other" target="_blank">OpenVPN - Allow clients to talk to each other</a></p></li>
-<li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Audible-AAC-to-MP3" target="_blank">Audible to MP3</a></p></li>
+<li><p><a href="https://github.com/NicolasLoew/wiki/wiki/OpenVPN---Allow-clients-to-talk-to-each-other" target="_blank">OpenVPN - Allow clients to talk to each other</a></p></li>
 <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Audible-AAC-to-MP3" target="_blank">Audible to MP3</a></p></li>
 <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Docker:-Run-Firefox-Image-via-Docker-Compose" target="_blank">Docker: Run Firefox Image via Docker Compose</a></p></li>
     </ul>
