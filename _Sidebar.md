@@ -1,8 +1,6 @@
 <ul>
   <li>Linux
     <ul>
-<li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Setup-OpenVPN-and--Wireguard-on-same-NATVPS" target="_blank">Setup OpenVPN and Wireguard on same NATVPS</a></p></li>
-
 
       <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/Setup-Chrome-RDP-on-Ubuntu" target="_blank">Setup Chrome RDP on Ubuntu</a></p></li>
       <li><p><a href="https://github.com/NicolasLoew/wiki/wiki/OpenVPN---Allow-clients-to-talk-to-each-other" target="_blank">OpenVPN - Allow clients to talk to each other</a></p></li>
