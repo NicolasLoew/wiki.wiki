@@ -1,3 +1,5 @@
+Use at own risk. DYOR (DoYourOwnResearch!)
+
 **1. Update packages**
 
 `apt update`
