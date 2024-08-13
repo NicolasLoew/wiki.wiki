@@ -56,4 +56,6 @@ _cat /etc/os-release_
 
 Automated Upgrade Bash Script by AI: https://github.com/NicolasLoew/vps/blob/master/debian10to11.sh
 
+Alternative Upgrade Bash Script by AI autonomously: https://github.com/NicolasLoew/vps/blob/master/debian10to11upgrade.sh
+
 Inofficial ZAP Debian 10 to 11: https://github.com/NicolasLoew/wiki/wiki/Inofficial-ZAP-KVM-Debian-10-to-11-way
