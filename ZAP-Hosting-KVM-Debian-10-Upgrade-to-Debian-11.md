@@ -35,7 +35,7 @@ _Just follow on-screen instructions. During the upgrade process, you may get var
 
 `apt full-upgrade`
 
-_You may see additional prompts about restarting services or updating existing config options. Review those carefully too. For instance, I got an opportunity to update or keep the OpenSSH config file:_ For OpenSSH select "Keep the local version currently installed"
+_You may see additional prompts about restarting services or updating existing config options. Review those carefully too. For instance, I got an opportunity to update or keep the OpenSSH config file:_ For OpenSSH select "**Keep the local version currently installed**"
 
 **7. Reboot**
 
