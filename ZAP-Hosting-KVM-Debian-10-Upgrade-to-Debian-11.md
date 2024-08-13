@@ -23,4 +23,14 @@
 
 `apt-get update --allow-insecure-repositories`
 
+**5. Minimal System upgrade**
 
+`apt upgrade --without-new-pkgs`
+
+
+_Just follow on-screen instructions. During the upgrade process, you may get various questions, like “Do you want to restart the service? ” OR “keep or erase config options” and so on. For example, I got a screen as follows indicating new changes: Press ‘q‘ to exit and further you may see additional screens:_
+
+
+**6. Full Upgrade**
+
+`apt full-upgrade`
