@@ -8,8 +8,11 @@ First of all the network driver TUN must be activated. This step is not required
 Insert the following lines afterwards:
 
 `#!/bin/bash`
+
 `mkdir /dev/net`
+
 `mknod /dev/net/tun c 10 200`
+
 `chmod 0666 /dev/net/tun`
 
 Save the file by pressing 'STRG+O', then 'Y' and finally press 'Enter'. To exit the file press 'CTRL+X'.
