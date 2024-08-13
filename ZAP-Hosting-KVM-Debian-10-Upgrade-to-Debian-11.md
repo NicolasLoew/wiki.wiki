@@ -49,3 +49,11 @@ _reboot_
 _lsb_release -a_
 
 _cat /etc/os-release_
+
+
+
+***
+
+Automated Upgrade Bash Script by AI: https://github.com/NicolasLoew/vps/blob/master/debian10to11.sh
+
+Inofficial ZAP Debian 10 to 11: https://github.com/NicolasLoew/wiki/wiki/Inofficial-ZAP-KVM-Debian-10-to-11-way
