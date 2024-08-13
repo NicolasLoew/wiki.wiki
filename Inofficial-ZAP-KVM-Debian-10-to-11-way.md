@@ -5,7 +5,7 @@ Du kannst das System updaten in dem du folgende Schritt durchführst:
 
 `apt upgrade`(um die gerade geholten Pakete zu installieren)
 
-_nano /etc/apt/sources.list_ (um die Paketlisten zu öffnen, diese werden im nächsten Schritt auf die von Debian 11 geändert)
+`nano /etc/apt/sources.list` (um die Paketlisten zu öffnen, diese werden im nächsten Schritt auf die von Debian 11 geändert)
 
 Du musst in der geöffneten sources.list nun die Paketquellen von Debian 10 auf Debian 11 updaten.
 
