@@ -46,6 +46,15 @@
     </ul>
 </li>
 
+<li><p><a href="https://github.com/NicolasLoew/wiki/wiki/SSH-Key-Setup-for-new-VPS" target="_blank">SSH Key Setup For New VPS on Ubuntu</a></p></li>
+    </ul>
+</li>
+
+<li><p><a href="https://github.com/NicolasLoew/vps/blob/master/setupvps.sh" target="_blank">My Setup Script for a new VPS with user and ssh key</a></p></li>
+    </ul>
+</li>
+
+
 </ul>
 
 <ul>
