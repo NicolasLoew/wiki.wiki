@@ -55,6 +55,8 @@ Edit according to the sample below; save and exit.
 
 #ChallengeResponseAuthentication no
 
+#with Ubuntu 24 or later ChallengeResponseAuthentication no is replaced by KbdInteractiveAuthentication no
+
 ## 4. Restart SSH and SSHD for changes to take effect
 
 `sudo systemctl restart ssh`
